@@ -1,16 +1,36 @@
-# React + Vite
+# E-BidHub — Live Luxury & Enthusiast Auction Marketplace
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENCE)
+[![React 18](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
+[![Firebase](https://img.shields.io/badge/Firebase-Auth%20%26%20Realtime-FFCA28?style=for-the-badge&logo=firebase)](https://firebase.google.com/)
 
-Currently, two official plugins are available:
+**E-BidHub** (`EbidHub-final`) is a React + Vite + Firebase web marketplace built for real-time bidding across luxury cars, superbikes, and collectibles.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Key Features & Pages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Marketplace Categories (`Menu`, `Cars`, `Bikes`)**: Interactive catalog showcasing featured vehicles (`Revuelto`, `I8`, `M4`, Ducatis, superbikes) with dedicated detail specs (`ProductPage`).
+- **Bidding Interface (`BiddingPage`)**: Live item bidding views connected to Firebase authentication (`Login`, Firebase `onAuthStateChanged`).
+- **Navigation & Info Views**: Responsive `Header`, `About`, `Contact`, and graceful `NotAvailable` fallback routes via `react-router-dom`.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+Build check:
+```bash
+npm run lint
+npm run build
+```
+
+---
+
+## License
+
+MIT License — Copyright (c) 2025 Yogesh Kumar. See [LICENCE](LICENCE).
